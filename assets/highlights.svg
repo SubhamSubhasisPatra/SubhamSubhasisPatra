@@ -1,0 +1,54 @@
+<svg viewBox="0 0 840 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Highlights: about one billion metrics and events processed, 60% lower API latency, 30% higher peak throughput, 300k views on a Stack Overflow answer, 6-star HackerRank, writing code in public since 2018.">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9f0a"/><stop offset="1" stop-color="#ff375f"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#30d158"/><stop offset="1" stop-color="#00c7be"/></linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset="1" stop-color="#5e5ce6"/></linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#bf5af2"/><stop offset="1" stop-color="#ff375f"/></linearGradient>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd60a"/><stop offset="1" stop-color="#ff9f0a"/></linearGradient>
+    <linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#64d2ff"/><stop offset="1" stop-color="#0a84ff"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#000" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .n { font-size: 52px; font-weight: 700; letter-spacing: -1.6px; }
+    .d { font-size: 15px; fill: #6e6e73; letter-spacing: -0.1px; }
+    .card { fill: #fff; }
+  </style>
+
+  <rect width="840" height="480" rx="24" fill="#f5f5f7"/>
+
+  <text x="40" y="76" class="sf" font-size="40" font-weight="700" fill="#1d1d1f" letter-spacing="-1">Get the highlights.</text>
+  <text x="800" y="76" class="tx" font-size="15" fill="#0066cc" text-anchor="end">Achievements ›</text>
+
+  <!-- row 1 -->
+  <g filter="url(#sh)">
+    <rect class="card" x="40"  y="112" width="242" height="160" rx="18"/>
+    <rect class="card" x="299" y="112" width="242" height="160" rx="18"/>
+    <rect class="card" x="558" y="112" width="242" height="160" rx="18"/>
+    <rect class="card" x="40"  y="288" width="242" height="160" rx="18"/>
+    <rect class="card" x="299" y="288" width="242" height="160" rx="18"/>
+    <rect class="card" x="558" y="288" width="242" height="160" rx="18"/>
+  </g>
+
+  <g class="sf">
+    <text x="64"  y="180" class="n" fill="url(#g1)">~1B</text>
+    <text x="323" y="180" class="n" fill="url(#g2)">60%</text>
+    <text x="582" y="180" class="n" fill="url(#g3)">30%</text>
+    <text x="64"  y="356" class="n" fill="url(#g4)">300k</text>
+    <text x="323" y="356" class="n" fill="url(#g5)">6</text>
+    <path transform="translate(380 337) scale(1.9)" fill="url(#g5)" d="M0 -10 L2.9 -4 L9.5 -3.1 L4.7 1.5 L5.9 8.1 L0 5 L-5.9 8.1 L-4.7 1.5 L-9.5 -3.1 L-2.9 -4 Z" stroke="url(#g5)" stroke-width="1.2" stroke-linejoin="round"/>
+    <text x="582" y="356" class="n" fill="url(#g6)">2018</text>
+  </g>
+
+  <g class="tx d">
+    <text x="64"  y="216"><tspan x="64">metrics &amp; events processed</tspan><tspan x="64" dy="21">by services I built.</tspan></text>
+    <text x="323" y="216"><tspan x="323">lower API latency, through</tspan><tspan x="323" dy="21">caching and indexing.</tspan></text>
+    <text x="582" y="216"><tspan x="582">higher peak throughput,</tspan><tspan x="582" dy="21">with smarter concurrency.</tspan></text>
+    <text x="64"  y="392"><tspan x="64">views on a single</tspan><tspan x="64" dy="21">Stack Overflow answer.</tspan></text>
+    <text x="323" y="392"><tspan x="323">on HackerRank. Problem</tspan><tspan x="323" dy="21">solving, sharpened.</tspan></text>
+    <text x="582" y="392"><tspan x="582">writing code in public,</tspan><tspan x="582" dy="21">and still shipping.</tspan></text>
+  </g>
+</svg>

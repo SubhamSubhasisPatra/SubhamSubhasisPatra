@@ -1,0 +1,39 @@
+<svg viewBox="0 0 415 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mongo Aggregator: a custom MongoDB-style aggregation pipeline for any JSON stream at runtime.">
+  <defs>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#30d158"/><stop offset="1" stop-color="#64d2ff"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1a14"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <path id="flow" d="M76 246 H340"/>
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 600; }
+  </style>
+  <rect width="415" height="360" rx="22" fill="url(#bg)"/>
+
+  <text x="207.5" y="62" text-anchor="middle" class="sf" font-size="34" font-weight="700" fill="url(#title)" letter-spacing="-0.8">Aggregator</text>
+  <text x="207.5" y="92" text-anchor="middle" class="sf" font-size="18" fill="#f5f5f7" letter-spacing="-0.2">One pipeline. Any JSON stream.</text>
+  <text y="124" text-anchor="middle" class="tx" font-size="15" fill="#2997ff"><tspan x="160">Learn more ›</tspan><tspan x="262">Source ›</tspan></text>
+
+  <line x1="76" y1="246" x2="340" y2="246" stroke="#30d158" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="3 5"/>
+
+  <circle r="4" fill="#f5f5f7">
+    <animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g class="mono" text-anchor="middle">
+    <rect x="44"  y="228" width="64" height="36" rx="18" fill="#1c1c1e" stroke="#3a3a3c"/>
+    <text x="76" y="250.5" fill="#f5f5f7">{ }</text>
+    <rect x="122" y="228" width="72" height="36" rx="18" fill="#1c1c1e" stroke="#30d158" stroke-opacity="0.6"/>
+    <text x="158" y="250.5" fill="#30d158">$match</text>
+    <rect x="208" y="228" width="72" height="36" rx="18" fill="#1c1c1e" stroke="#64d2ff" stroke-opacity="0.6"/>
+    <text x="244" y="250.5" fill="#64d2ff">$group</text>
+    <rect x="294" y="228" width="72" height="36" rx="18" fill="#1c1c1e" stroke="#bf5af2" stroke-opacity="0.6"/>
+    <text x="330" y="250.5" fill="#bf5af2">$sort</text>
+  </g>
+
+
+  <text x="207.5" y="196" text-anchor="middle" class="mono" font-weight="400" fill="#6e6e73">{ "svc": "api", "ms": 42 } → stream</text>
+  <text x="207.5" y="304" text-anchor="middle" class="mono" font-weight="400" fill="#30d158">[ { "_id": "api", "p95": 61 } ]</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg viewBox="0 0 840 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech Specs. Languages: Python, TypeScript, JavaScript, Rust. Backend: Node.js, GraphQL, REST, Kafka. Frontend: React, Redux, Tauri. Storage: PostgreSQL, MongoDB, Redis, Elasticsearch. Cloud: AWS Lambda, Kinesis, S3, EKS, Docker, Kubernetes, Jenkins. Observability: OpenTelemetry, Prometheus, Grafana, Splunk. Availability: Bengaluru, IST.">
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .k { font-size: 19px; font-weight: 600; fill: #1d1d1f; letter-spacing: -0.3px; }
+    .v { font-size: 15px; fill: #1d1d1f; }
+    .c { font-size: 13px; fill: #6e6e73; }
+    .hr { stroke: #d2d2d7; stroke-width: 1; }
+  </style>
+  <rect width="840" height="640" rx="24" fill="#fff"/>
+  <rect x="0.5" y="0.5" width="839" height="639" rx="23.5" fill="none" stroke="#d2d2d7"/>
+
+  <text x="40" y="78" class="sf" font-size="40" font-weight="700" fill="#1d1d1f" letter-spacing="-1">Tech Specs</text>
+  <line x1="40" y1="110" x2="800" y2="110" class="hr"/>
+
+  <g class="tx">
+    <text x="40" y="150" class="k">Languages</text>
+    <text x="250" y="150" class="v">Python · TypeScript · JavaScript · Rust</text>
+    <text x="250" y="172" class="c">Primary: Python and TypeScript, end to end.</text>
+    <line x1="40" y1="196" x2="800" y2="196" class="hr"/>
+
+    <text x="40" y="236" class="k">Backend</text>
+    <text x="250" y="236" class="v">Node.js · GraphQL · REST · Kafka</text>
+    <text x="250" y="258" class="c">Event-driven services built for ~1B metrics and events.</text>
+    <line x1="40" y1="282" x2="800" y2="282" class="hr"/>
+
+    <text x="40" y="322" class="k">Frontend</text>
+    <text x="250" y="322" class="v">React · Redux · TypeScript · Tauri</text>
+    <text x="250" y="344" class="c">Operational dashboards and native-feeling desktop apps.</text>
+    <line x1="40" y1="368" x2="800" y2="368" class="hr"/>
+
+    <text x="40" y="408" class="k">Storage</text>
+    <text x="250" y="408" class="v">PostgreSQL · MongoDB · Redis · Elasticsearch</text>
+    <text x="250" y="430" class="c">Indexing and caching that cut API latency ~60%.</text>
+    <line x1="40" y1="454" x2="800" y2="454" class="hr"/>
+
+    <text x="40" y="494" class="k">Cloud</text>
+    <text x="250" y="494" class="v">AWS Lambda · Kinesis · S3 · EKS · Docker · Kubernetes · Jenkins</text>
+    <text x="250" y="516" class="c">From a single function to clusters, with CI/CD throughout.</text>
+    <line x1="40" y1="540" x2="800" y2="540" class="hr"/>
+
+    <text x="40" y="580" class="k">Observability</text>
+    <text x="250" y="580" class="v">OpenTelemetry · Prometheus · Grafana · Splunk</text>
+    <text x="250" y="602" class="c">If it runs in production, it reports in.</text>
+  </g>
+</svg>

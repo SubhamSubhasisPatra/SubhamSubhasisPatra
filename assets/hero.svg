@@ -1,0 +1,80 @@
+<svg viewBox="0 0 840 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Subham Subhasis Patra. Built to scale. Software Engineer II at JPMorgan Chase.">
+  <defs>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="0.35" stop-color="#ff5e8a"/>
+      <stop offset="0.7" stop-color="#a166ff"/>
+      <stop offset="1" stop-color="#4fb3ff"/>
+      <animate attributeName="x1" values="0;-0.4;0" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0.6;1" dur="9s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#ff5e8a" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chip" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a3a3c"/>
+      <stop offset="0.5" stop-color="#1c1c1e"/>
+      <stop offset="1" stop-color="#2c2c2e"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd7a8"/>
+      <stop offset="0.5" stop-color="#ff7aa8"/>
+      <stop offset="1" stop-color="#8fa8ff"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a1a1a6"/>
+    </linearGradient>
+    <pattern id="pins-h" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect x="3" width="6" height="10" rx="1.5" fill="#6e6e73"/>
+    </pattern>
+    <pattern id="pins-v" width="10" height="12" patternUnits="userSpaceOnUse">
+      <rect y="3" width="10" height="6" rx="1.5" fill="#6e6e73"/>
+    </pattern>
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect width="840" height="600" rx="24" fill="#000"/>
+
+  <!-- copy -->
+  <g text-anchor="middle">
+    <text x="420" y="84" class="sf" font-size="26" font-weight="600" fill="#f5f5f7" letter-spacing="-0.4">Subham Subhasis Patra
+      <animate attributeName="opacity" values="0;1" dur="0.9s" fill="freeze"/>
+    </text>
+    <text x="420" y="172" class="sf" font-size="82" font-weight="700" fill="url(#headline)" letter-spacing="-2.6">Built to scale.
+      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.3;1" dur="1.4s" fill="freeze"/>
+    </text>
+    <text x="420" y="222" class="sf" font-size="22" font-weight="500" fill="#f5f5f7" letter-spacing="-0.3">Software Engineer II at JPMorgan Chase.</text>
+    <text x="420" y="252" class="sf" font-size="22" font-weight="500" fill="#86868b" letter-spacing="-0.3">Backends and pipelines that hold up at a billion events.</text>
+  </g>
+
+  <!-- CTAs -->
+  <g class="tx" font-size="16" text-anchor="middle">
+    <rect x="296" y="282" width="118" height="42" rx="21" fill="#0071e3"/>
+    <text x="355" y="308.5" fill="#fff" font-weight="500">Hire me</text>
+    <rect x="426.75" y="282.75" width="116.5" height="40.5" rx="20.25" fill="none" stroke="#2997ff" stroke-width="1.5"/>
+    <text x="485" y="308.5" fill="#2997ff" font-weight="500">See the work</text>
+  </g>
+
+  <!-- chip -->
+  <circle cx="420" cy="460" r="170" fill="url(#glow)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(420 462)">
+    <rect x="-66" y="-92" width="132" height="10" fill="url(#pins-h)"/>
+    <rect x="-66" y="82" width="132" height="10" fill="url(#pins-h)"/>
+    <rect x="-92" y="-66" width="10" height="132" fill="url(#pins-v)"/>
+    <rect x="82" y="-66" width="10" height="132" fill="url(#pins-v)"/>
+    <rect x="-84" y="-84" width="168" height="168" rx="22" fill="url(#rim)"/>
+    <rect x="-82" y="-82" width="164" height="164" rx="20.5" fill="url(#chip)"/>
+    <rect x="-70" y="-70" width="140" height="140" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="0" y="-18" text-anchor="middle" class="tx" font-size="11" font-weight="600" fill="#a1a1a6" letter-spacing="2.4">SSP</text>
+    <text x="0" y="28" text-anchor="middle" class="sf" font-size="46" font-weight="700" fill="url(#silver)" letter-spacing="-1">SE II</text>
+    <text x="0" y="54" text-anchor="middle" class="tx" font-size="8.5" fill="#6e6e73" letter-spacing="0.5">ENGINEERED IN BENGALURU</text>
+  </g>
+</svg>

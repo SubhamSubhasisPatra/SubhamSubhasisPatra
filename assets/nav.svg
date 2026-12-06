@@ -1,0 +1,30 @@
+<svg viewBox="0 0 840 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Navigation">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #d2d2d7; letter-spacing: -0.1px; }
+    .m { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #f5f5f7; letter-spacing: -0.4px; }
+  </style>
+  <rect width="840" height="48" rx="14" fill="#161617"/>
+  <rect x="0.5" y="0.5" width="839" height="47" rx="13.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <!-- monogram -->
+  <circle cx="34" cy="24" r="13" fill="none" stroke="#f5f5f7" stroke-width="1.4"/>
+  <text x="34" y="29" text-anchor="middle" class="m" font-size="13">sp</text>
+
+  <!-- menu -->
+  <text y="28.5" class="t" text-anchor="middle">
+    <tspan x="170">Overview</tspan>
+    <tspan x="262">Highlights</tspan>
+    <tspan x="352">Work</tspan>
+    <tspan x="436">Tech Specs</tspan>
+    <tspan x="532">Activity</tspan>
+    <tspan x="616">Contact</tspan>
+  </text>
+
+  <!-- search glyph -->
+  <circle cx="748" cy="22.5" r="5.5" fill="none" stroke="#d2d2d7" stroke-width="1.4"/>
+  <line x1="752" y1="26.5" x2="756" y2="30.5" stroke="#d2d2d7" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- hire pill -->
+  <rect x="772" y="13" width="52" height="22" rx="11" fill="#0071e3"/>
+  <text x="798" y="28" text-anchor="middle" class="t" style="fill:#fff;font-size:12px;font-weight:500">Hire</text>
+</svg>

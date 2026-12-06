@@ -1,0 +1,41 @@
+<svg viewBox="0 0 415 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="openDM: a free download manager built with Rust, Tauri and React.">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a84ff"/><stop offset="1" stop-color="#64d2ff"/></linearGradient>
+    <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2c2e"/><stop offset="1" stop-color="#1c1c1e"/></linearGradient>
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .f { font-size: 12px; fill: #f5f5f7; }
+    .s { font-size: 11px; fill: #86868b; }
+  </style>
+  <rect width="415" height="360" rx="22" fill="#000"/>
+
+  <text x="207.5" y="62" text-anchor="middle" class="sf" font-size="34" font-weight="700" fill="#f5f5f7" letter-spacing="-0.8">openDM</text>
+  <text x="207.5" y="92" text-anchor="middle" class="sf" font-size="18" fill="#f5f5f7" letter-spacing="-0.2">Download everything. Fast.</text>
+  <text y="124" text-anchor="middle" class="tx" font-size="15" fill="#2997ff"><tspan x="160">Learn more ›</tspan><tspan x="262">Source ›</tspan></text>
+
+  <!-- window -->
+  <rect x="62" y="152" width="291" height="178" rx="14" fill="url(#win)" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="82" y="180" class="tx" font-size="12" font-weight="600" fill="#f5f5f7">Downloads</text>
+  <text x="333" y="180" class="tx s" text-anchor="end">Rust · Tauri · React</text>
+  <line x1="62" y1="192" x2="353" y2="192" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <g class="tx">
+    <text x="82" y="216" class="f">lecture-01.mp4</text><text x="333" y="216" class="s" text-anchor="end">1.2 GB</text>
+    <rect x="82" y="224" width="251" height="5" rx="2.5" fill="#3a3a3c"/>
+    <rect x="82" y="224" width="251" height="5" rx="2.5" fill="url(#bar)"/>
+
+    <text x="82" y="256" class="f">dataset.zip</text><text x="333" y="256" class="s" text-anchor="end">48 MB/s</text>
+    <rect x="82" y="264" width="251" height="5" rx="2.5" fill="#3a3a3c"/>
+    <rect x="82" y="264" width="170" height="5" rx="2.5" fill="url(#bar)">
+      <animate attributeName="width" values="20;251;251" keyTimes="0;0.8;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="82" y="296" class="f">course-notes.pdf</text><text x="333" y="296" class="s" text-anchor="end">queued</text>
+    <rect x="82" y="304" width="251" height="5" rx="2.5" fill="#3a3a3c"/>
+    <rect x="82" y="304" width="60" height="5" rx="2.5" fill="url(#bar)">
+      <animate attributeName="width" values="5;5;130;5" keyTimes="0;0.4;0.95;1" dur="4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

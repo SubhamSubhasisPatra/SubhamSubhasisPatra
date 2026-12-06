@@ -1,0 +1,37 @@
+<svg viewBox="0 0 415 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pave: an engineering codex agent on Cloudflare Workers AI, Workflows and Durable Objects.">
+  <defs>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9f0a"/><stop offset="1" stop-color="#ff375f"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.08"/></filter>
+  </defs>
+  <style>
+    .sf { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .tx { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .r { font-size: 12.5px; fill: #1d1d1f; }
+    .mono { font-family: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #1d1d1f; }
+  </style>
+  <rect width="415" height="360" rx="22" fill="#f5f5f7"/>
+
+  <text x="207.5" y="62" text-anchor="middle" class="sf" font-size="34" font-weight="700" fill="url(#title)" letter-spacing="-0.8">Pave</text>
+  <text x="207.5" y="92" text-anchor="middle" class="sf" font-size="18" fill="#1d1d1f" letter-spacing="-0.2">The paved path, enforced at the edge.</text>
+  <text y="124" text-anchor="middle" class="tx" font-size="15" fill="#0066cc"><tspan x="160">Learn more ›</tspan><tspan x="262">Source ›</tspan></text>
+
+  <rect x="62" y="152" width="291" height="178" rx="14" fill="#fff" filter="url(#sh)"/>
+  <text x="82" y="180" class="tx" font-size="12" font-weight="600" fill="#1d1d1f">Engineering Codex</text>
+  <text x="333" y="180" class="tx" font-size="11" fill="#86868b" text-anchor="end">wrangler.toml</text>
+  <line x1="62" y1="192" x2="353" y2="192" stroke="#d2d2d7" stroke-width="0.8"/>
+
+  <g>
+    <circle cx="90" cy="214" r="8" fill="#30d158"/><path d="M86 214 l3 3 l5 -6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="106" y="218" class="mono">compatibility_date pinned</text>
+    <circle cx="90" cy="244" r="8" fill="#30d158"/><path d="M86 244 l3 3 l5 -6" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="106" y="248" class="mono">observability enabled</text>
+    <circle cx="90" cy="274" r="8" fill="#ff375f"/><path d="M87 271 l6 6 M93 271 l-6 6" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="106" y="278" class="mono">secret found in [vars]</text>
+    <circle cx="90" cy="274" r="8" fill="none" stroke="#ff375f" stroke-width="2">
+      <animate attributeName="r" values="8;15" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.6;0" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="82" y="296" width="251" height="22" rx="11" fill="#f5f5f7"/>
+  <text x="207.5" y="311" text-anchor="middle" class="tx" font-size="11" fill="#6e6e73">Workers AI · Workflows · Durable Objects</text>
+</svg>
